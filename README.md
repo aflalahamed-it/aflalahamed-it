@@ -86,7 +86,9 @@ I'm continuously improving my technical skills and looking forward to applying m
 🔗 **[View GitHub Repository](https://github.com/aflalahamed-it/Bank-Marketing-Campaign-Analysis)**
 
 --
+
 (**Academic Group Projects**)
+
 -
 ### 2. Colombo Tea Auction Price Analysis
 **Technologies:** R, RStudio, Statistical Modelling
