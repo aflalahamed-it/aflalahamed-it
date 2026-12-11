@@ -82,11 +82,11 @@ I'm continuously improving my technical skills and looking forward to applying m
   - **Loan Analysis:** Examined subscription patterns based on housing loan and personal loan status.
 - Calculated key business KPIs, including total customers, successful subscriptions, unsuccessful subscriptions, and conversion rate.
 - **Key Result:** Analysed 45,211 customer records and identified 5,289 successful term-deposit subscriptions, representing an overall conversion rate of approximately 11.70%.
+- 
 🔗 **[View GitHub Repository](https://github.com/aflalahamed-it/Bank-Marketing-Campaign-Analysis)**
-
-       
-
+--
 (**Academic Group Projects**)
+-
 ### 2. Colombo Tea Auction Price Analysis
 **Technologies:** R, RStudio, Statistical Modelling
 
