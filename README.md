@@ -71,7 +71,7 @@ I'm continuously improving my technical skills and looking forward to applying m
 
 ## 🚀 Featured Projects
 
-### 1. Bank Marketing Campaign Performance & Customer Insights
+### 1. Bank Marketing Campaign Performance & Customer Insights (**Individual Project**)
 **Technologies:** Python, Pandas, Matplotlib, Seaborn, SQL Server, Power BI, DAX, Excel, Jupyter Notebook / Google Colab
 
 - Developed an end-to-end data analytics project using the UCI Bank Marketing dataset to analyse customer behaviour and evaluate term-deposit marketing campaign performance.
